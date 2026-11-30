@@ -1185,7 +1185,6 @@ DEPENDENCIES
   pubid!
   relaton (= 3.0.0.pre.alpha.11)
   relaton-bib (= 2.2.0.pre.alpha.1)
-  relaton-render (= 3.0.0.pre.alpha.19)
 
 BUNDLED WITH
    2.5.22
